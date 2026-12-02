@@ -3,6 +3,7 @@
 **Filed:** 2026-06-05
 **Related:** ADR 0020 (System-Assigned Per-Study Participant Codes)
 **Priority:** Medium (not blocking, but critical for federal deployment)
+**Status:** Resolved — the migration now backfills existing rows with per-study codes in creation order, in one transaction (covered by `src/__tests__/integration/participant-code-migration.test.ts`)
 
 ## Issue
 
